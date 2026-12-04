@@ -1,0 +1,16 @@
+# data, models, outputs are not tracked
+*.ckpt
+*.pth
+*.pt
+*.npz
+*.extxyz
+*.xyz
+*.traj
+*.png
+*.csv
+data/
+outputs/
+logs/
+preds/
+__pycache__/
+*.pyc
