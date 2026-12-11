@@ -1,4 +1,4 @@
-# gnequip-charge-embedding
+# charge-aware-mlip
 
 Analysis scripts.
 
